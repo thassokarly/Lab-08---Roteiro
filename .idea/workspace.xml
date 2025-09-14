@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a3c9029f-3c19-47af-90ed-d4b1d630203b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/FigurinhaApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/controller/AlbumController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/controller/FigurinhaController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/dto/AlbumDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/dto/FigurinhaDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/dto/UserDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/exception/ApiErrorResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/exception/ResourceNotFoundException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/handler/RestExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/models/Album.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/models/Figurinha.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/models/Photo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/models/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/repository/AlbumRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/repository/FigurinhaRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/repository/PhotoRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/repository/UserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/services/AlbumService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/services/FigurinhaService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/services/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/validation/Selecao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/br/ufpb/dcx/dsc/figurinhas/validation/SelecaoValidator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/br/ufpb/dcx/dsc/figurinhas/TodolistApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/FigurinhaApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/controller/AlbumController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/controller/FigurinhaController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/controller/UserController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/dto/AlbumDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/dto/FigurinhaDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/dto/UserDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/models/Album.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/models/Figurinha.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/models/Photo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/models/User.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/repository/AlbumRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/repository/FigurinhaRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/repository/PhotoRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/repository/UserRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/services/AlbumService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/services/FigurinhaService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/services/UserService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/validation/Selecao.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/br/ufpb/dcx/dsc/figurinhas/validation/SelecaoValidator.class" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="32hAPmxtl6jH1njBnUHty3REh6f" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/THASSO/IdeaProjects/Lab-08---Roteiro&quot;
+  }
+}</component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a3c9029f-3c19-47af-90ed-d4b1d630203b" name="Changes" comment="" />
+      <created>1757862408590</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757862408590</updated>
+    </task>
+    <servers />
+  </component>
+</project>
